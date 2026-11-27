@@ -109,6 +109,10 @@ static int GetConfigFile( const char *arg1, const char *arg2 ) {
       fprintf( stderr, "%s: mem error\n", cmd );
     }
   }
+
+  printf("Test Coverity \n %s");
+  printf("Test Coverity 2 \n %s");
+  
   return exitcd;
 }
 #define CREDSZ_LG 33000
